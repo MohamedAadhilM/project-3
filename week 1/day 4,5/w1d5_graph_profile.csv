@@ -1,0 +1,7 @@
+measure,entities,mean,p99,max,shared_by_2plus
+users per device,6449,1.1062180182974104,2.0,14,447
+users per IP,3186,1.9770872567482738,4.0,35,1738
+users per phone,6076,1.0092165898617511,1.0,7,12
+users per identity doc,6115,1.0027800490596892,1.0,4,9
+transfers out per account,8085,7.287322201607916,15.0,20,8003
+transfers in per account,8085,7.287322201607916,17.0,44,8001

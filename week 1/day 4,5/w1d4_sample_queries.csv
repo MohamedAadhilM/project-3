@@ -1,0 +1,7 @@
+query,rows_returned,milliseconds
+devices used by 3+ users,15,14
+identity documents used by 2+ users,9,4
+phones used by 2+ users,12,4
+IPs with the most users,10,3
+largest money senders,10,7
+inflows to external accounts (cash-out),10,4

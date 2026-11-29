@@ -1,0 +1,4 @@
+requirement,met,evidence,status
+Extract relational transactional datasets and entity metadata,True,"58,968 transactions + users, accounts, devices, IPs (simulated, real schema)",DONE
+"Architect a scalable property graph model (users, devices, bank accounts; transactions, shared IPs)",True,"6 node labels, 6 relationship types; schema in results/w1d2_graph_schema.json",DONE
+Ingest the modelled data into a graph database engine,True,"36,043 nodes and 92,660 relationships; all 12 types reconcile (Kuzu run; Neo4j scripts generated, not executed)",DONE

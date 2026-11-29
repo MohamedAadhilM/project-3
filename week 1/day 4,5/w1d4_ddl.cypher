@@ -1,0 +1,12 @@
+CREATE NODE TABLE User(user_id STRING, full_name STRING, email STRING, dob DATE, signup_date DATE, city STRING, kyc_level INT64, PRIMARY KEY (user_id));
+CREATE NODE TABLE Account(account_id STRING, bank_name STRING, account_type STRING, opened_date DATE, status STRING, is_external BOOLEAN, PRIMARY KEY (account_id));
+CREATE NODE TABLE Device(device_id STRING, device_type STRING, os STRING, fingerprint_hash STRING, PRIMARY KEY (device_id));
+CREATE NODE TABLE IPAddress(ip_id STRING, ip_address STRING, asn STRING, country STRING, is_vpn_proxy BOOLEAN, PRIMARY KEY (ip_id));
+CREATE NODE TABLE Phone(phone_hash STRING, PRIMARY KEY (phone_hash));
+CREATE NODE TABLE IdentityDoc(id_doc_hash STRING, PRIMARY KEY (id_doc_hash));
+CREATE REL TABLE OWNS(FROM User TO Account);
+CREATE REL TABLE USES_DEVICE(FROM User TO Device, first_seen DATE, last_seen DATE, sessions INT64);
+CREATE REL TABLE LOGGED_IN_FROM(FROM User TO IPAddress, logins INT64, first_login DATE, last_login DATE);
+CREATE REL TABLE HAS_PHONE(FROM User TO Phone);
+CREATE REL TABLE HAS_ID_DOC(FROM User TO IdentityDoc);
+CREATE REL TABLE TRANSFERRED_TO(FROM Account TO Account, txn_id STRING, ts TIMESTAMP, amount DOUBLE, currency STRING, channel STRING, status STRING);

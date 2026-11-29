@@ -1,0 +1,6 @@
+rule,users_flagged,true_fraud_caught,precision,recall,f1
+R1  in a shared-identity component of 8+ users,844,132,0.15639810426540285,1.0,0.27049180327868855
+"R2  same, hubs (>20 users) removed",764,132,0.17277486910994763,1.0,0.29464285714285715
+R3  shares 2+ DIFFERENT link types with another user,132,132,1.0,1.0,1.0
+R4  owns an account in a cycle of large transfers (<= 5 hops),132,132,1.0,1.0,1.0
+R3 or R4 combined,132,132,1.0,1.0,1.0

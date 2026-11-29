@@ -1,0 +1,13 @@
+kind,name,loaded,seconds,expected,match
+node,User,6132,0.07,6132,True
+node,Account,8085,0.05,8085,True
+node,Device,6449,0.04,6449,True
+node,IPAddress,3186,0.03,3186,True
+node,Phone,6076,0.03,6076,True
+node,IdentityDoc,6115,0.03,6115,True
+relationship,OWNS,8045,0.03,8045,True
+relationship,USES_DEVICE,7134,0.04,7134,True
+relationship,LOGGED_IN_FROM,6299,0.03,6299,True
+relationship,HAS_PHONE,6132,0.02,6132,True
+relationship,HAS_ID_DOC,6132,0.02,6132,True
+relationship,TRANSFERRED_TO,58918,0.33,58918,True
