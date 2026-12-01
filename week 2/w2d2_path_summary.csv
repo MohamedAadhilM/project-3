@@ -1,0 +1,7 @@
+measure,value
+average shortest path (hops),4.083019967753938
+median,4.0
+95th percentile,5.0
+longest seen (diameter lower bound),7.0
+sources sampled,300.0
+pairs measured,2418900.0

@@ -1,0 +1,7 @@
+graph,algorithm,modularity,communities,largest,mean_ring_recovery,mean_ring_purity,rings_recovered_90,ari_fraud_rings,nmi_fraud_rings
+money-only (accounts),Louvain,0.7778472128578484,68,242,0.9952380952380953,0.5718290202694131,5,0.7483309730007912,0.9136207034338073
+money-only (accounts),Leiden,0.7796420461616361,69,241,1.0,0.6404892790728465,6,0.7320000309896082,0.9169693434851288
+identity-only (users),Louvain,0.9931281800320018,2715,40,1.0,1.0,12,1.0,1.0
+identity-only (users),Leiden,0.9931281800320018,2715,40,1.0,1.0,12,1.0,1.0
+combined (users),Louvain,0.6990777683725465,52,183,1.0,1.0,12,1.0,1.0
+combined (users),Leiden,0.6990777683725466,52,183,1.0,1.0,12,1.0,1.0
